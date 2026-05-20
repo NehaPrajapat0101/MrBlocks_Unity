@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 7b36ea51b5c134c469591029b1bcf09e
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - backgroundAudioSource: {instanceID: 0}
+  - soundFXAudioSource: {instanceID: 0}
+  - levelCompleteAudio: {instanceID: 0}
+  - buttonClickAudio: {fileID: 8300000, guid: 15e9f634e944e104dab8ac20d84b5e12, type: 3}
+  - gameOverAudio: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
